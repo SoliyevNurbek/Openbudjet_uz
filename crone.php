@@ -4,7 +4,7 @@ include 'Telegram.php';
 include 'functions.php';
 
 $tg = new Telegram([
-	'token' => ""
+	'token' => "8543063552:AAFyCu3lZhE2ItgjNX-IJ-amtZr8n8XspbI"
 ]);
 
 
