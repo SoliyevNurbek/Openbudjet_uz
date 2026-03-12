@@ -26,7 +26,7 @@ $ref_payment = intval(file_get_contents('data/ref_payment.dat'));
 $token_file = 'data/token.dat';
 $token = trim(file_exists($token_file) ? file_get_contents($token_file) : '');
 if (empty($token)) {
-    $token = trim(getenv('8543063552:AAFyCu3lZhE2ItgjNX-IJ-amtZr8n8XspbI'));
+    $token = trim(getenv('TELEGRAM_BOT_TOKEN'));
 }
 if (empty($token)) {
     error_log('Error: Telegram token not configured. Set data/token.dat or TELEGRAM_BOT_TOKEN.');
